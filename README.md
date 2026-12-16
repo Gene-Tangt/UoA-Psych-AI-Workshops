@@ -19,13 +19,13 @@ This is a workshop series and informal meet-up run in the School of Psychology. 
 ## Sessions
 
 - [Session 01: Context and Skills](sessions/01_context_and_skills)
-
+- [Session 02: Introduction to Claude Code](sessions/02_claude_code) (start with the [info sheet](sessions/02_claude_code/info_sheet.md))
 
 ## Getting Started
 
 ```bash
-git clone https://github.com/Gene-Tangt/UoA-Psych-AI-Workshop.git
-cd UoA-Psych-AI-Workshop
+git clone https://github.com/Gene-Tangt/UoA-Psych-AI-Workshops.git
+cd UoA-Psych-AI-Workshops
 ```
 
 ## Contact
