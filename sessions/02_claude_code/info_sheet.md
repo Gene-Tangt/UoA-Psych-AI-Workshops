@@ -63,6 +63,7 @@ A helper Claude with its own context window: it does a task and returns only a s
 
 | Agent | What it does |
 |---|---|
+| [dashboard-designer](library/agents/dashboard-designer.md) | Looks at your data (e.g. a CSV) and proposes a dashboard: format, panels, chart types, filters and layout. Read-only. |
 | [dashboard-reviewer](library/agents/dashboard-reviewer.md) | Reviews the dashboard and its data, and suggests improvements and better ways to display the data. Read-only. |
 
 ---
