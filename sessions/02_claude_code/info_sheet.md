@@ -64,6 +64,7 @@ A helper Claude with its own context window: it does a task and returns only a s
 | Agent | What it does |
 |---|---|
 | [dashboard-designer](library/agents/dashboard-designer.md) | Looks at your data (e.g. a CSV) and proposes a dashboard: format, panels, chart types, filters and layout. Read-only. |
+| [colour-designer](library/agents/colour-designer.md) | Suggests three colour palettes (primary, secondary, accent) from your project's purpose, and checks their contrast. Searches the web. Read-only. |
 | [dashboard-reviewer](library/agents/dashboard-reviewer.md) | Reviews the dashboard and its data, and suggests improvements and better ways to display the data. Read-only. |
 
 ---
@@ -78,3 +79,10 @@ claude plugin install unslop@heydamir --scope project
 ```
 
 Then run `/reload-plugins` (or restart Claude). To install from GitHub instead, use `heydamir/unslop` in place of the local path.
+
+# More Resources
+
+Collections to browse, also listed in [library/others.md](library/others.md):
+
+- [Everything Claude Code](https://github.com/affaan-m/ECC/tree/main)
+- [Awesome design](https://github.com/VoltAgent/awesome-design-md)
